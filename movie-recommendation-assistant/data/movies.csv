@@ -1,0 +1,162 @@
+movie_id,title,language,genres,year,rating,plot
+M001,The Shawshank Redemption,English,Drama,1994,9.3,A banker jailed for murder befriends a fellow inmate and clings to hope.
+M002,The Godfather,English,Crime|Drama,1972,9.2,The ageing head of a crime family hands control to his reluctant son.
+M003,The Dark Knight,English,Action|Crime|Thriller,2008,9.0,Batman faces an anarchic criminal mastermind who pushes Gotham to its limits.
+M004,Inception,English,Action|Sci-Fi|Thriller,2010,8.8,A thief who steals secrets from dreams is offered one last impossible job.
+M005,Interstellar,English,Adventure|Drama|Sci-Fi,2014,8.7,Explorers travel through a wormhole in search of a new home for humanity.
+M006,The Matrix,English,Action|Sci-Fi,1999,8.7,A hacker discovers the world he knows is a computer simulation.
+M007,Forrest Gump,English,Drama|Romance,1994,8.8,A kind-hearted man drifts through decades of American history.
+M008,Pulp Fiction,English,Crime|Drama,1994,8.9,"Interlocking stories of hitmen, a boxer and a gangster's wife in Los Angeles."
+M009,The Fellowship of the Ring,English,Adventure|Fantasy|Drama,2001,8.8,A hobbit sets out with a band of allies to destroy a dangerous ring.
+M010,Toy Story,English,Animation|Adventure|Comedy|Family,1995,8.3,A cowboy doll's world is shaken when a space ranger toy arrives.
+M011,Finding Nemo,English,Animation|Adventure|Family|Comedy,2003,8.2,An anxious clownfish crosses the ocean to find his lost son.
+M012,The Lion King,English,Animation|Adventure|Drama|Family|Musical,1994,8.5,A young lion prince must reclaim his place after a family tragedy.
+M013,Up,English,Animation|Adventure|Comedy|Family,2009,8.3,An elderly widower ties balloons to his house and sets off on a journey.
+M014,Inside Out,English,Animation|Comedy|Family|Fantasy,2015,8.1,A girl's emotions guide her through a difficult move to a new city.
+M015,Coco,English,Animation|Family|Fantasy|Musical,2017,8.4,A boy who dreams of music enters the Land of the Dead to understand his family.
+M016,La La Land,English,Drama|Musical|Romance,2016,8.0,An aspiring actress and a jazz pianist chase their dreams in Los Angeles.
+M017,The Grand Budapest Hotel,English,Adventure|Comedy|Crime,2014,8.1,A legendary concierge and his lobby boy are tangled in a theft and a family fortune.
+M018,Gladiator,English,Action|Adventure|Drama|History,2000,8.5,A betrayed Roman general returns as a gladiator to seek justice.
+M019,Titanic,English,Drama|Romance,1997,7.9,A young couple from different classes fall in love aboard an ocean liner.
+M020,The Silence of the Lambs,English,Crime|Horror|Thriller,1991,8.6,A trainee FBI agent seeks help from an imprisoned psychiatrist to catch a killer.
+M021,Se7en,English,Crime|Mystery|Thriller,1995,8.6,Two detectives hunt a killer who stages crimes around the seven deadly sins.
+M022,Jurassic Park,English,Adventure|Sci-Fi|Thriller,1993,8.2,A theme park of cloned dinosaurs turns dangerous when security fails.
+M023,Back to the Future,English,Adventure|Comedy|Sci-Fi,1985,8.5,A teenager is sent back to 1955 and must make sure his parents fall in love.
+M024,The Princess Bride,English,Adventure|Comedy|Fantasy|Romance,1987,8.0,A farmhand sets out to rescue his true love from a scheming prince.
+M025,Spider-Man: Into the Spider-Verse,English,Animation|Action|Adventure|Family,2018,8.4,A Brooklyn teenager meets Spider-people from other dimensions.
+M026,Mad Max: Fury Road,English,Action|Adventure|Sci-Fi,2015,8.1,A drifter and a rebel driver race across a desert wasteland.
+M027,Get Out,English,Horror|Mystery|Thriller,2017,7.7,A young man visiting his girlfriend's family notices unsettling behaviour.
+M028,A Quiet Place,English,Drama|Horror|Sci-Fi,2018,7.5,A family lives in silence to avoid creatures that hunt by sound.
+M029,The Social Network,English,Biography|Drama,2010,7.8,The founding of Facebook and the legal fights that followed.
+M030,Whiplash,English,Drama|Musical,2014,8.5,A young drummer is pushed to the limit by a ruthless music teacher.
+M031,The Pursuit of Happyness,English,Biography|Drama,2006,8.0,A struggling salesman fights homelessness while raising his young son.
+M032,Good Will Hunting,English,Drama|Romance,1997,8.3,A janitor with a gift for mathematics is mentored by a therapist.
+M033,Knives Out,English,Comedy|Crime|Mystery,2019,7.9,A detective investigates the death of a wealthy novelist surrounded by suspects.
+M034,Paddington 2,English,Adventure|Comedy|Family,2017,7.8,A polite bear is wrongly jailed and sets out to clear his name.
+M035,Hidden Figures,English,Biography|Drama|History,2016,7.8,Three mathematicians play key roles in the early American space programme.
+M036,Dunkirk,English,Action|Drama|History|War,2017,7.8,Soldiers on the beaches of France await rescue as enemy forces close in.
+M037,1917,English,Drama|War|Thriller,2019,8.2,Two young soldiers race across enemy territory to deliver a vital message.
+M038,Rocky,English,Drama|Sport,1976,8.1,A small-time boxer gets a shot at the heavyweight title.
+M039,Mamma Mia!,English,Comedy|Musical|Romance,2008,6.5,A bride-to-be invites three possible fathers to her wedding on a Greek island.
+M040,Die Hard,English,Action|Thriller,1988,8.2,An off-duty cop fights terrorists who have taken over a skyscraper.
+M041,Home Alone,English,Comedy|Family,1990,7.7,A boy left behind at Christmas defends his house from burglars.
+M042,Ratatouille,English,Animation|Comedy|Family|Fantasy,2007,8.1,A rat with a gift for cooking joins the kitchen of a Paris restaurant.
+M043,The Notebook,English,Drama|Romance,2004,7.8,A couple's summer romance is tested by class and time.
+M044,John Wick,English,Action|Crime|Thriller,2014,7.4,A retired hitman is drawn back into the underworld.
+M045,Shutter Island,English,Mystery|Thriller,2010,8.2,A US marshal investigates a disappearance at a hospital for the criminally insane.
+M046,The Sixth Sense,English,Drama|Mystery|Thriller,1999,8.2,A child psychologist treats a boy who claims to see hidden things.
+M047,Jumanji: Welcome to the Jungle,English,Action|Adventure|Comedy,2017,6.9,Four teenagers are pulled into a video game as its avatars.
+M048,Moana,English,Animation|Adventure|Family|Musical,2016,7.6,A chieftain's daughter sails across the ocean to save her island.
+M049,Everything Everywhere All at Once,English,Action|Adventure|Comedy|Sci-Fi,2022,7.8,A laundromat owner is pulled into a multiverse conflict.
+M050,Soul,English,Animation|Adventure|Comedy|Family|Fantasy,2020,8.0,A jazz teacher gets a chance to ponder what makes life worth living.
+M051,Oppenheimer,English,Biography|Drama|History,2023,8.3,The physicist who led the wartime effort to build the atomic bomb.
+M052,Barbie,English,Adventure|Comedy|Fantasy,2023,6.9,A doll leaves her perfect world to look for meaning in the real one.
+M053,Dune,English,Action|Adventure|Sci-Fi,2021,8.0,A noble heir takes on the stewardship of a dangerous desert planet.
+M054,The Truman Show,English,Comedy|Drama|Sci-Fi,1998,8.2,A man slowly realises his life is a television broadcast.
+M055,Catch Me If You Can,English,Biography|Comedy|Crime|Drama,2002,8.1,A teenage con artist is pursued by an FBI agent.
+M056,Intouchables,French,Biography|Comedy|Drama,2011,8.5,A wealthy man and his unlikely caregiver build a lively friendship.
+M057,Amélie,French,Comedy|Romance,2001,8.3,A shy Parisian waitress quietly improves the lives of those around her.
+M058,Spirited Away,Japanese,Animation|Adventure|Family|Fantasy,2001,8.6,A girl wanders into a spirit world and must work to free her parents.
+M059,Your Name,Japanese,Animation|Drama|Fantasy|Romance,2016,8.4,Two teenagers mysteriously swap bodies and try to find each other.
+M060,Parasite,Korean,Comedy|Drama|Thriller,2019,8.5,A poor family schemes its way into the lives of a wealthy household.
+M061,Oldboy,Korean,Action|Drama|Mystery|Thriller,2003,8.4,A man freed after years of captivity hunts for the reason behind it.
+M062,Train to Busan,Korean,Action|Horror|Thriller,2016,7.6,Passengers fight to survive a zombie outbreak on a speeding train.
+M063,Pan's Labyrinth,Spanish,Drama|Fantasy|War,2006,8.2,A girl in post-war Spain discovers a mysterious labyrinth.
+M064,Life Is Beautiful,Italian,Comedy|Drama|Romance|War,1997,8.6,A father uses imagination to shield his young son from the horrors around them.
+M065,Cinema Paradiso,Italian,Drama|Romance,1988,8.5,A filmmaker recalls his boyhood friendship with a village projectionist.
+M066,3 Idiots,Hindi,Comedy|Drama,2009,8.4,Three engineering students navigate friendship and a rigid education system.
+M067,Dangal,Hindi,Biography|Drama|Sport,2016,8.3,A former wrestler trains his daughters to become world-class champions.
+M068,Lagaan,Hindi,Drama|Musical|Sport,2001,8.1,Villagers challenge British officers to a cricket match to escape a heavy tax.
+M069,Dil Chahta Hai,Hindi,Comedy|Drama|Romance,2001,8.1,Three friends in Mumbai drift apart and learn lessons about love.
+M070,Zindagi Na Milegi Dobara,Hindi,Adventure|Comedy|Drama,2011,8.2,Three friends take a road trip across Spain before one of them marries.
+M071,Queen,Hindi,Adventure|Comedy|Drama,2013,8.2,A jilted bride goes on her honeymoon alone and discovers herself.
+M072,Barfi!,Hindi,Comedy|Drama|Romance,2012,8.1,A cheerful deaf and mute man is loved by two very different women.
+M073,Andhadhun,Hindi,Comedy|Crime|Thriller,2018,8.2,A pianist who appears blind is pulled into a tangled murder.
+M074,Drishyam (2015),Hindi,Crime|Drama|Thriller,2015,8.2,A cable operator goes to great lengths to protect his family.
+M075,Kahaani,Hindi,Mystery|Thriller,2012,8.1,A pregnant woman searches Kolkata for her missing husband.
+M076,Gully Boy,Hindi,Drama|Musical,2019,7.9,A young man from a Mumbai slum finds his voice as a rapper.
+M077,Taare Zameen Par,Hindi,Drama|Family,2007,8.3,A teacher helps a struggling child discover his hidden talent.
+M078,PK,Hindi,Comedy|Drama|Sci-Fi,2014,8.1,An alien stranded on Earth questions faith and customs.
+M079,Swades,Hindi,Drama,2004,8.2,A NASA scientist returns to an Indian village and rethinks his goals.
+M080,Rang De Basanti,Hindi,Drama|History,2006,8.1,Students making a documentary are inspired by freedom fighters.
+M081,Chak De! India,Hindi,Drama|Sport,2007,8.1,A disgraced hockey player coaches the national women's team.
+M082,Jab We Met,Hindi,Comedy|Drama|Romance,2007,7.9,A heartbroken businessman and a talkative girl share a train journey.
+M083,Kabhi Khushi Kabhie Gham,Hindi,Drama|Family|Musical|Romance,2001,7.4,A family is torn apart by a son's choice of bride.
+M084,Dilwale Dulhania Le Jayenge,Hindi,Comedy|Drama|Musical|Romance,1995,8.0,Two young Indians fall in love during a trip across Europe.
+M085,Sholay,Hindi,Action|Adventure|Comedy|Drama,1975,8.1,Two petty crooks are hired to capture a feared bandit.
+M086,Gangs of Wasseypur,Hindi,Action|Crime|Drama,2012,8.2,A decades-long rivalry between coal-mining families in Dhanbad.
+M087,Article 15,Hindi,Crime|Drama|Mystery,2019,8.1,A police officer investigates a crime in a caste-divided village.
+M088,Uri: The Surgical Strike,Hindi,Action|Drama|War,2019,8.2,Indian commandos plan a cross-border retaliation.
+M089,Bajrangi Bhaijaan,Hindi,Adventure|Comedy|Drama,2015,8.0,A devout man helps a mute girl find her way home across the border.
+M090,Stree,Hindi,Comedy|Horror,2018,7.5,A town is haunted by a spirit that stalks men during festival nights.
+M091,Tumbbad,Hindi,Fantasy|Horror|Mystery,2018,8.2,A man's greed draws him toward a cursed treasure.
+M092,Piku,Hindi,Comedy|Drama,2015,7.6,A daughter copes with her eccentric father on a road trip.
+M093,Vicky Donor,Hindi,Comedy|Drama|Romance,2012,7.8,A young man becomes a sperm donor and finds life gets complicated.
+M094,Munna Bhai M.B.B.S.,Hindi,Comedy|Drama|Romance,2003,8.1,A gangster enrols in medical school to fulfil his father's dream.
+M095,Wake Up Sid,Hindi,Comedy|Drama|Romance,2009,7.6,A spoilt young man grows up after meeting an aspiring writer.
+M096,Super 30,Hindi,Biography|Drama,2019,7.9,A mathematician coaches underprivileged students for engineering entrance exams.
+M097,Badhaai Ho,Hindi,Comedy|Drama|Family,2018,7.9,A middle-aged couple's unexpected news shocks their family.
+M098,Tamasha,Hindi,Drama|Musical|Romance,2015,7.3,A man tries to break free from a scripted life.
+M099,Jawan,Hindi,Action|Thriller,2023,7.0,A man driven by a mission sets out to right wrongs.
+M100,Vikram,Tamil,Action|Crime|Thriller,2022,8.3,Special agents hunt a masked group behind a string of mysterious killings.
+M101,Kaithi,Tamil,Action|Crime|Thriller,2019,8.5,A freed prisoner must drive a truck of injured cops through one tense night.
+M102,Master,Tamil,Action|Drama|Thriller,2021,7.3,An alcoholic professor clashes with a gangster who exploits a juvenile home.
+M103,Asuran,Tamil,Action|Drama,2019,8.4,A farmer protects his family from a powerful landlord.
+M104,Vada Chennai,Tamil,Action|Crime|Drama,2018,8.4,A carrom player is pulled into gang wars in North Chennai.
+M105,Super Deluxe,Tamil,Comedy|Crime|Drama,2019,8.3,Interwoven stories of ordinary people during one very unusual day.
+M106,96,Tamil,Drama|Romance,2018,8.5,Two former classmates meet again after twenty-two years.
+M107,Soorarai Pottru,Tamil,Biography|Drama,2020,8.7,A man from a small village dreams of launching a low-cost airline.
+M108,Jai Bhim,Tamil,Crime|Drama,2021,8.8,A lawyer fights for justice for a tribal family.
+M109,Pariyerum Perumal,Tamil,Drama|Romance,2018,8.6,A law student confronts discrimination at his college.
+M110,Karnan,Tamil,Action|Drama,2021,7.9,A fearless young man rises against injustice in his village.
+M111,Ponniyin Selvan: I,Tamil,Action|Adventure|Drama|History,2022,7.6,Intrigue and ambition swirl around the Chola throne.
+M112,Ponniyin Selvan: II,Tamil,Action|Adventure|Drama|History,2023,7.1,Old rivalries and loyalties are tested as the Chola succession is decided.
+M113,Enthiran,Tamil,Action|Romance|Sci-Fi,2010,7.1,A scientist's humanoid robot develops human emotions.
+M114,Anniyan,Tamil,Action|Romance|Thriller,2005,8.2,A mild-mannered lawyer with a second persona punishes civic offenders.
+M115,Thuppakki,Tamil,Action|Thriller,2012,7.9,An army officer on leave uncovers a dangerous plot in Mumbai.
+M116,Mersal,Tamil,Action|Drama|Thriller,2017,7.2,A doctor takes on a corrupt medical system.
+M117,Theri,Tamil,Action|Crime|Drama,2016,7.2,A police officer's quiet life hides a past he left behind.
+M118,Ghajini,Tamil,Action|Mystery|Romance|Thriller,2005,7.3,A man with short-term memory pursues the people who wronged him.
+M119,Vinnaithaandi Varuvaayaa,Tamil,Drama|Musical|Romance,2010,8.1,A young filmmaker falls for a woman from a different faith.
+M120,Minnale,Tamil,Comedy|Drama|Musical|Romance,2001,7.5,A man discovers his college rival is connected to his new bride.
+M121,Alaipayuthey,Tamil,Drama|Musical|Romance,2000,8.1,A young couple struggles with the realities of a secret marriage.
+M122,Bombay,Tamil,Drama|Romance,1995,8.1,A couple from different faiths faces turmoil in Mumbai.
+M123,Roja,Tamil,Drama|Musical|Romance,1992,8.1,A young wife campaigns for her kidnapped husband's release.
+M124,Nayakan,Tamil,Crime|Drama,1987,8.6,A boy grows up to become a powerful figure in Mumbai's underworld.
+M125,Thevar Magan,Tamil,Action|Drama,1992,8.4,A man returns to his village and is drawn into a family feud.
+M126,Anbe Sivam,Tamil,Adventure|Comedy|Drama,2003,8.6,Two opposite strangers bond on a journey to Chennai.
+M127,Kaakha Kaakha,Tamil,Action|Crime|Romance,2003,8.0,A police officer's romance collides with a gang war.
+M128,Vettaiyaadu Vilaiyaadu,Tamil,Action|Crime|Mystery|Thriller,2006,8.1,A Chennai cop pursues a pair of serial killers.
+M129,Pizza,Tamil,Horror|Mystery|Thriller,2012,7.6,A pizza delivery boy encounters eerie events in an old house.
+M130,Maanagaram,Tamil,Action|Crime|Thriller,2017,8.0,Four lives across Chennai collide in a single night.
+M131,Ratsasan,Tamil,Crime|Mystery|Thriller,2018,8.3,An aspiring filmmaker turned cop hunts a ruthless serial killer.
+M132,Love Today,Tamil,Comedy|Romance,2022,7.9,A couple swap phones for a day to test their trust.
+M133,Maharaja,Tamil,Action|Crime|Thriller,2024,8.4,A barber files an odd police complaint about a missing dustbin.
+M134,Sarpatta Parambarai,Tamil,Action|Drama|Sport,2021,8.2,A young boxer rises through the ranks in 1970s Chennai.
+M135,Vaaranam Aayiram,Tamil,Drama|Romance,2008,8.2,A son looks back on his father's influence across his life.
+M136,Baahubali: The Beginning,Telugu,Action|Adventure|Drama|Fantasy,2015,8.0,A young man discovers his royal lineage and a kingdom in peril.
+M137,RRR,Telugu,Action|Drama|History,2022,7.8,Two revolutionaries form a friendship in 1920s India.
+M138,Pushpa: The Rise,Telugu,Action|Crime|Drama,2021,7.6,A labourer rises in the red sandalwood smuggling trade.
+M139,Arjun Reddy,Telugu,Drama|Romance,2017,8.1,A brilliant but short-tempered surgeon spirals after heartbreak.
+M140,Eega,Telugu,Action|Fantasy|Thriller,2012,7.7,A murdered man is reborn as a housefly bent on revenge.
+M141,Magadheera,Telugu,Action|Fantasy|Romance,2009,7.7,A warrior's love story echoes across centuries.
+M142,Jersey,Telugu,Drama|Sport,2019,8.5,A failed cricketer returns to the game for the sake of his son.
+M143,Mahanati,Telugu,Biography|Drama,2018,8.4,The life story of a legendary actress of Indian cinema.
+M144,Sita Ramam,Telugu,Drama|History|Romance,2022,8.5,A soldier's letters to a mystery woman spark a quest decades later.
+M145,Ala Vaikunthapurramuloo,Telugu,Action|Comedy|Drama|Musical,2020,7.3,A man raised in the wrong family finally learns the truth.
+M146,Pelli Choopulu,Telugu,Comedy|Romance,2016,8.1,A student and a food-truck entrepreneur meet through an arranged match.
+M147,Goodachari,Telugu,Action|Mystery|Thriller,2018,7.9,A young man joins a secret intelligence agency.
+M148,Drishyam (2013),Malayalam,Crime|Drama|Thriller,2013,8.2,A cable operator goes to great lengths to protect his family.
+M149,Premam,Malayalam,Comedy|Drama|Musical|Romance,2015,8.2,A man's romances across three stages of his life.
+M150,Bangalore Days,Malayalam,Comedy|Drama|Romance,2014,8.3,Three cousins pursue their dreams in Bangalore.
+M151,Kumbalangi Nights,Malayalam,Comedy|Drama|Romance,2019,8.4,Four brothers in a fishing village slowly rebuild their family.
+M152,Manjummel Boys,Malayalam,Adventure|Drama|Thriller,2024,8.3,Friends on a trip to Kodaikanal face a harrowing rescue.
+M153,Maheshinte Prathikaaram,Malayalam,Comedy|Drama|Romance,2016,8.2,A photographer vows revenge after a humiliating street fight.
+M154,Angamaly Diaries,Malayalam,Action|Crime|Drama,2017,7.6,A young man grows up amid gangs in a small Kerala town.
+M155,Jallikattu,Malayalam,Action|Drama|Thriller,2019,7.2,A runaway buffalo throws a hill village into chaos.
+M156,Ustad Hotel,Malayalam,Comedy|Drama|Family|Romance,2012,8.2,A young man learns the heart of cooking from his grandfather.
+M157,Minnal Murali,Malayalam,Action|Comedy|Fantasy|Sci-Fi,2021,7.8,A village tailor gains superpowers after a lightning strike.
+M158,Sudani from Nigeria,Malayalam,Comedy|Drama|Sport,2018,7.9,A football club manager hosts an injured African player.
+M159,Kantara,Kannada,Action|Drama|Fantasy|Thriller,2022,8.2,A village legend and a forest dispute collide.
+M160,K.G.F: Chapter 1,Kannada,Action|Crime|Drama,2018,8.2,A young man rises to power in the Kolar gold fields.
+M161,Charlie 777,Kannada,Adventure|Comedy|Drama|Family,2022,8.8,A lonely man bonds with a stray dog on an unexpected road trip.
